@@ -37,7 +37,7 @@ C# · WPF · .NET · Flutter · Dart · Supabase · JavaScript · HTML · CSS ·
 
 - **GitHub:** [flopez-prog8](https://github.com/flopez-prog8)
 - **LinkedIn:** pendiente
-- **Email:** pendiente
+- **Email:** [flopezw8@hotmail.com](mailto:flopezw8@hotmail.com)
 
 ---
 
@@ -80,4 +80,4 @@ C# · WPF · .NET · Flutter · Dart · Supabase · JavaScript · HTML · CSS ·
 
 - **GitHub:** [flopez-prog8](https://github.com/flopez-prog8)
 - **LinkedIn:** pending
-- **Email:** pending
+- **Email:** [flopezw8@hotmail.com](mailto:flopezw8@hotmail.com)
